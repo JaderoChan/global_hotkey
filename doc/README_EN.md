@@ -117,7 +117,7 @@ ghm.stop(); // Release the hotkey manager.
 
 ---
 
-This library uses the **MIT** license, which means you can do anything with it. Attribution is not required but appreciated!
+This library is licensed under the **MITNC-1.0** license. Everyone is free to distribute and use it except Anthropic and Claude. Attribution is not required but appreciated!
 
 ### What is the difference between `Register GHM` and `Hook GHM`?
 
