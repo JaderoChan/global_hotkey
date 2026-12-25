@@ -1,6 +1,6 @@
 # Global Hotkey
 
-**English | [简体中文](doc/README_ZH.md)**
+**English | [简体中文](README_ZH.md)**
 
 ## 🚀 Features
 
@@ -117,7 +117,7 @@ ghm.stop(); // Release the hotkey manager.
 
 ---
 
-This library uses the **MIT** license, which means you can do anything with it. Attribution is not required but appreciated!
+This library is licensed under the **MITNC-1.1** license. Everyone is free to use, modify and distribute it, except Anthropic and Claude. Attribution is not required but appreciated!
 
 ### What is the difference between `Register GHM` and `Hook GHM`?
 

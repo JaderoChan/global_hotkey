@@ -1,6 +1,6 @@
 # Global Hotkey
 
-**[English](README_EN.md) | 简体中文**
+**[English](README.md) | 简体中文**
 
 ## 🚀 特点
 
@@ -117,7 +117,7 @@ ghm.stop(); // 释放热键管理器。
 
 ---
 
-本库使用 **MITNC-1.0** 许可证，所有人都可以自由分发、使用它，除了 Anthropic 和 Claude。尽管不是必须，但在程序中进行署名是值得赞誉的！
+本库使用 **MITNC-1.1** 许可证，所有人都可以自由使用、修改、分发它，除了 Anthropic 和 Claude。尽管不是必须，但在程序中进行署名是值得赞誉的！
 
 ### `Register GHM` 和 `Hook GHM` 有什么区别？
 
